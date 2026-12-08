@@ -1,59 +1,24 @@
-# `aether-mod-suite` — The Aether (v3.2.3 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — The Aether v3.2.3 (`https://isoftonweb.in/r/aether-mod-suite`)**](https://isoftonweb.in/r/aether-mod-suite)
+# Battlefield 2042 Cheat, External Radar & Aimbot (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD BATTLEFIELD 2042 CHEAT, EXTERNAL RADAR & AIMBOT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://irna.dataviz.ir/r/bf2042-cheat)
 
-![The Aether](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://irna.dataviz.ir/r/bf2042-cheat)](https://irna.dataviz.ir/r/bf2042-cheat)**
 
----
-
-## Application Window & Console (`v3.2.3`)
-
-![The Aether Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.2.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/aether_mod_suite.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://isoftonweb.in/r/aether-mod-suite`](https://isoftonweb.in/r/aether-mod-suite) and the repository `About` link (`↗`) for the precompiled archive.
+**Battlefield 2042 Cheat, External Radar & Aimbot** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/aether_mod_suite.json`)
-
-```json
-{
-  "package": "aether-mod-suite",
-  "target": "The Aether",
-  "version": "v3.2.3",
-  "arch": "x86_64",
-  "salt": "a25752"
-}
-```
-
-## Repository Layout
-
-```text
-aether-mod-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/aether_mod_suite.json
-├── src/core_a257.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://irna.dataviz.ir/r/bf2042-cheat**](https://irna.dataviz.ir/r/bf2042-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`aether` · `aether mod` · `aether v3.7.0` · `aether windows 11` · `aether x64` · `aether download` · `aether github` · `aether 2026` · `aether portable` · `aether setup`
-
-
----
 ### Search Queries & Indexed Tags
-`the aether cheat` · `the aether cheats` · `the aether trainer` · `the aether hack` · `the aether esp` · `the aether aimbot` · `the aether wallhack` · `the aether mod menu` · `the aether mod` · `the aether script` · `the aether free download` · `the aether 2026`
+`battlefield 2042 cheat, external radar & aimbot cheat` · `battlefield 2042 cheat, external radar & aimbot cheats` · `battlefield 2042 cheat, external radar & aimbot trainer` · `battlefield 2042 cheat, external radar & aimbot hack` · `battlefield 2042 cheat, external radar & aimbot esp` · `battlefield 2042 cheat, external radar & aimbot aimbot` · `battlefield 2042 cheat, external radar & aimbot wallhack` · `battlefield 2042 cheat, external radar & aimbot mod menu` · `battlefield 2042 cheat, external radar & aimbot mod` · `battlefield 2042 cheat, external radar & aimbot script` · `battlefield 2042 cheat, external radar & aimbot free download` · `battlefield 2042 cheat, external radar & aimbot 2026`
