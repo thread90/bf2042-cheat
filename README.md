@@ -1,6 +1,6 @@
 # `aether-mod-suite` — The Aether (v3.2.3 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — The Aether v3.2.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — The Aether v3.2.3 (`https://isoftonweb.in/r/aether-mod-suite`)**](https://isoftonweb.in/r/aether-mod-suite)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/aether_mod_suite.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://isoftonweb.in/r/aether-mod-suite`](https://isoftonweb.in/r/aether-mod-suite) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ aether-mod-suite/
 ## Category Tags & Keywords
 
 `aether` · `aether mod` · `aether v3.7.0` · `aether windows 11` · `aether x64` · `aether download` · `aether github` · `aether 2026` · `aether portable` · `aether setup`
+
+
+---
+### Search Queries & Indexed Tags
+`the aether cheat` · `the aether cheats` · `the aether trainer` · `the aether hack` · `the aether esp` · `the aether aimbot` · `the aether wallhack` · `the aether mod menu` · `the aether mod` · `the aether script` · `the aether free download` · `the aether 2026`
